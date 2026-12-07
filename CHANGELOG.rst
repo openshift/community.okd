@@ -4,6 +4,20 @@ OKD Collection Release Notes
 
 .. contents:: Topics
 
+v5.1.0
+======
+
+Release Summary
+---------------
+
+This minor release replaces ``ansible.module_utils.six`` imports with Python 3 standard library equivalents.
+
+Minor Changes
+-------------
+
+- Add sanity test ignore files for ansible-core 2.20 and 2.21 (https://github.com/openshift/community.okd/pull/287).
+- Replace ``ansible.module_utils.six`` imports (``iteritems``, ``string_types``) with Python 3 stdlib equivalents (https://github.com/openshift/community.okd/pull/287).
+
 v5.0.0
 ======
 
